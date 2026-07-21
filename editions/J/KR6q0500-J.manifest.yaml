@@ -19,14 +19,14 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0500_000-J.yaml, hash: 'sha256:e4face7d72c8c637d6c27a8ead069b2c3a5c88613337e3006502a1ee005518ec'}
+  - {seq: 0, filename: KR6q0500_000-J.yaml, hash: 'sha256:f3158dd3f7ffd37fb09a0d78d4a6ac36d7681e1c73ad245b9a9223dba59738fd'}
   - {seq: 1, filename: KR6q0500_001-J.yaml, hash: 'sha256:2f174d6ba39121917b24457b5f67d5267361631be3019871002c03c750946cf1'}
   - {seq: 2, filename: KR6q0500_002-J.yaml, hash: 'sha256:4a9637705cc0c3093d44b969f5c2f34ef6e934154ed2e3318f17731e38677537'}
   - {seq: 3, filename: KR6q0500_003-J.yaml, hash: 'sha256:a886ff1f8a56557b5501e4030600dd682f6c1e8f2b6781d0990019ea88d906f6'}
   - {seq: 4, filename: KR6q0500_004-J.yaml, hash: 'sha256:beed5b5a3db845d7ef5262c2cc72e2368eccca59ddc318d9bf9f771d41e2026e'}
   - {seq: 5, filename: KR6q0500_005-J.yaml, hash: 'sha256:a2315244556e76298a0a8f85765b8e556207973b590c8b52faf636f67015c2dd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0500_000-J.markers.yaml, hash: 'sha256:9248a533670942b1840677976b7d3b681006e36d233850185a69be06170431d0'}
+  - {seq: 0, role: markers, filename: assets/KR6q0500_000-J.markers.yaml, hash: 'sha256:3d3a1016d344f30a1ac92d4c0672bbcaee309d175a63d0a95d9e0a26b7e590ee'}
   - {seq: 1, role: markers, filename: assets/KR6q0500_001-J.markers.yaml, hash: 'sha256:8445ef38be61406a437e42e8b7770389675cec1956579e27bbc92cb116a857b2'}
   - {seq: 2, role: markers, filename: assets/KR6q0500_002-J.markers.yaml, hash: 'sha256:32550f89d080707fb971960ceea5e2da47ac541e340cbb14cf21bff3f1c93ec4'}
   - {seq: 3, role: markers, filename: assets/KR6q0500_003-J.markers.yaml, hash: 'sha256:3f452fe37eb3aae84966273738ac20147593e65f3e123cd636acb3eec16d5342'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0500_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0500_J_000-mulu-2
     span:
-    - front
+    - body
     - 625
     - 625
   label: 目次
@@ -173,4 +173,4 @@ table_of_contents:
   label: 行實
   type: mulu
   level: 1
-hash: sha256:21be6e7afaaa9fa7dd5373567a0fb49fe336775fcad6ef26c474902f90f25481
+hash: sha256:c5383f124e914f8ba463befb9f9c32ff044ad5b67c5c7841aa22cb5f2a2f4dbb

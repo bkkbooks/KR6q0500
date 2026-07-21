@@ -21,14 +21,14 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0500_000.yaml, hash: 'sha256:8e56034d0d1aa3c6f97f5a72c898624a0e1a60721fd2507059d8bfecc961979b'}
+  - {seq: 0, filename: KR6q0500_000.yaml, hash: 'sha256:1794915f82fcdc2cb0eba9ae45b8f805bdecffd220679800a0bf11068c3b7d65'}
   - {seq: 1, filename: KR6q0500_001.yaml, hash: 'sha256:9dbfaca829fa22babb4db677ad55337bca8fad9fc795a24f5263422e10f98205'}
   - {seq: 2, filename: KR6q0500_002.yaml, hash: 'sha256:feaf88f34daccf0e3db218b7f2c49f159a3923afb6802ced3b9c9c714b4cf151'}
   - {seq: 3, filename: KR6q0500_003.yaml, hash: 'sha256:1f548db26cb918b3794586371088553bea1cd1338329362551f407e2bc0d7bfc'}
   - {seq: 4, filename: KR6q0500_004.yaml, hash: 'sha256:4291cf999775c4700c58cc15efe94826520e2fbce7511bc47bc78ff7fe59b489'}
   - {seq: 5, filename: KR6q0500_005.yaml, hash: 'sha256:055b9a5f0606e4166447c20dbac7a8ba008006338e22c1277d20bd8442d35b13'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0500_000.markers.yaml, hash: 'sha256:18ed4cb9e6dff6acbc794472d0469e6f65988451e3b7e49603c83c56900c0ca2'}
+  - {seq: 0, role: markers, filename: assets/KR6q0500_000.markers.yaml, hash: 'sha256:9f3102ec46ed0b429d5016852c072d51dfc3a3b778e8aff8fd39b14fe6530e80'}
   - {seq: 1, role: markers, filename: assets/KR6q0500_001.markers.yaml, hash: 'sha256:6423bcc694fe7bebcf0fb7a962ad2361bc088b839006f5e1a096b41cb423a0ee'}
   - {seq: 2, role: markers, filename: assets/KR6q0500_002.markers.yaml, hash: 'sha256:3eae2dd9919fd643c029c1b26cb4b4c8426cdf8dfc65ab5ed078797389c299bc'}
   - {seq: 3, role: markers, filename: assets/KR6q0500_003.markers.yaml, hash: 'sha256:57ace9ae7e33cdbf1cf7d3d2086e130c371130d2013108da514e6ee66151c60e'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0500_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0500_J_000-mulu-2
     span:
-    - front
+    - body
     - 625
     - 625
   label: 目次
@@ -175,7 +175,7 @@ table_of_contents:
   label: 行實
   type: mulu
   level: 1
-hash: sha256:02350fab5eac442eaf7ede0e61745afbcae5fc967a2f51d98e2b164bbfd6839b
+hash: sha256:fe0b8b535fe313b6177c6decabe88f4768d791f7ffd31df8b07212a1e3f14f74
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
